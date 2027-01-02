@@ -1,0 +1,144 @@
+{"workload": "A", "target": "salvobase", "threads": 1, "ops_per_sec": 1694.5, "p50_ms": 0.885, "p99_ms": 14.511, "commit": "78b8463", "date": "2027-01-02", "duration_s": 11.908}
+{"workload": "A", "target": "mongodb", "threads": 1, "ops_per_sec": 4055.2, "p50_ms": 0.238, "p99_ms": 0.296, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.467}
+{"workload": "A", "target": "salvobase", "threads": 1, "ops_per_sec": 1810.6, "p50_ms": 0.886, "p99_ms": 6.963, "commit": "78b8463", "date": "2027-01-02", "duration_s": 11.066}
+{"workload": "A", "target": "mongodb", "threads": 1, "ops_per_sec": 4064.3, "p50_ms": 0.237, "p99_ms": 0.297, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.461}
+{"workload": "A", "target": "salvobase", "threads": 1, "ops_per_sec": 1915.4, "p50_ms": 0.884, "p99_ms": 6.443, "commit": "78b8463", "date": "2027-01-02", "duration_s": 10.451}
+{"workload": "A", "target": "mongodb", "threads": 1, "ops_per_sec": 4063.6, "p50_ms": 0.238, "p99_ms": 0.301, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.462}
+{"workload": "A", "target": "salvobase", "threads": 4, "ops_per_sec": 3801.5, "p50_ms": 0.967, "p99_ms": 6.639, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.632}
+{"workload": "A", "target": "mongodb", "threads": 4, "ops_per_sec": 9743.1, "p50_ms": 0.369, "p99_ms": 0.809, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.027}
+{"workload": "A", "target": "salvobase", "threads": 4, "ops_per_sec": 3916.6, "p50_ms": 0.965, "p99_ms": 4.323, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.554}
+{"workload": "A", "target": "mongodb", "threads": 4, "ops_per_sec": 10002.6, "p50_ms": 0.368, "p99_ms": 0.756, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.0}
+{"workload": "A", "target": "salvobase", "threads": 4, "ops_per_sec": 3871.4, "p50_ms": 0.959, "p99_ms": 7.455, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.584}
+{"workload": "A", "target": "mongodb", "threads": 4, "ops_per_sec": 8905.2, "p50_ms": 0.395, "p99_ms": 1.147, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.124}
+{"workload": "A", "target": "salvobase", "threads": 8, "ops_per_sec": 7291.5, "p50_ms": 1.028, "p99_ms": 5.823, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.373}
+{"workload": "A", "target": "mongodb", "threads": 8, "ops_per_sec": 12956.6, "p50_ms": 0.575, "p99_ms": 1.406, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "A", "target": "salvobase", "threads": 8, "ops_per_sec": 6673.0, "p50_ms": 1.036, "p99_ms": 5.743, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.499}
+{"workload": "A", "target": "mongodb", "threads": 8, "ops_per_sec": 12676.3, "p50_ms": 0.575, "p99_ms": 1.49, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "A", "target": "salvobase", "threads": 8, "ops_per_sec": 6728.8, "p50_ms": 1.01, "p99_ms": 6.151, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.487}
+{"workload": "A", "target": "mongodb", "threads": 8, "ops_per_sec": 12760.8, "p50_ms": 0.571, "p99_ms": 1.462, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "A", "target": "salvobase", "threads": 16, "ops_per_sec": 9092.2, "p50_ms": 1.357, "p99_ms": 15.039, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.101}
+{"workload": "A", "target": "mongodb", "threads": 16, "ops_per_sec": 13101.8, "p50_ms": 1.129, "p99_ms": 3.247, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "A", "target": "salvobase", "threads": 16, "ops_per_sec": 9815.3, "p50_ms": 1.367, "p99_ms": 10.479, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.024}
+{"workload": "A", "target": "mongodb", "threads": 16, "ops_per_sec": 13186.4, "p50_ms": 1.094, "p99_ms": 3.197, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "A", "target": "salvobase", "threads": 16, "ops_per_sec": 11106.7, "p50_ms": 1.328, "p99_ms": 4.231, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "A", "target": "mongodb", "threads": 16, "ops_per_sec": 13737.4, "p50_ms": 1.079, "p99_ms": 3.117, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 1, "ops_per_sec": 2947.6, "p50_ms": 0.898, "p99_ms": 20.399, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.393}
+{"workload": "B", "target": "mongodb", "threads": 1, "ops_per_sec": 3848.7, "p50_ms": 0.257, "p99_ms": 0.376, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.599}
+{"workload": "B", "target": "salvobase", "threads": 1, "ops_per_sec": 3462.9, "p50_ms": 0.917, "p99_ms": 7.955, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.888}
+{"workload": "B", "target": "mongodb", "threads": 1, "ops_per_sec": 3963.9, "p50_ms": 0.25, "p99_ms": 0.326, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.524}
+{"workload": "B", "target": "salvobase", "threads": 1, "ops_per_sec": 3383.5, "p50_ms": 0.897, "p99_ms": 5.583, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.958}
+{"workload": "B", "target": "mongodb", "threads": 1, "ops_per_sec": 3921.8, "p50_ms": 0.255, "p99_ms": 0.346, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.55}
+{"workload": "B", "target": "salvobase", "threads": 4, "ops_per_sec": 5625.6, "p50_ms": 1.012, "p99_ms": 204.031, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.778}
+{"workload": "B", "target": "mongodb", "threads": 4, "ops_per_sec": 8203.7, "p50_ms": 0.455, "p99_ms": 1.142, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.22}
+{"workload": "B", "target": "salvobase", "threads": 4, "ops_per_sec": 9649.0, "p50_ms": 1.02, "p99_ms": 15.167, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.037}
+{"workload": "B", "target": "mongodb", "threads": 4, "ops_per_sec": 10010.9, "p50_ms": 0.372, "p99_ms": 0.775, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 4, "ops_per_sec": 6073.9, "p50_ms": 0.998, "p99_ms": 133.375, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.657}
+{"workload": "B", "target": "mongodb", "threads": 4, "ops_per_sec": 10110.2, "p50_ms": 0.371, "p99_ms": 0.775, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 8, "ops_per_sec": 11579.6, "p50_ms": 1.297, "p99_ms": 29.455, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "mongodb", "threads": 8, "ops_per_sec": 13005.3, "p50_ms": 0.571, "p99_ms": 1.562, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 8, "ops_per_sec": 12146.4, "p50_ms": 1.206, "p99_ms": 132.735, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "mongodb", "threads": 8, "ops_per_sec": 12823.9, "p50_ms": 0.588, "p99_ms": 1.491, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 8, "ops_per_sec": 13818.9, "p50_ms": 1.23, "p99_ms": 9.039, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "mongodb", "threads": 8, "ops_per_sec": 13433.9, "p50_ms": 0.549, "p99_ms": 1.56, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 16, "ops_per_sec": 16254.6, "p50_ms": 1.716, "p99_ms": 12.135, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "mongodb", "threads": 16, "ops_per_sec": 13391.2, "p50_ms": 1.137, "p99_ms": 3.383, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 16, "ops_per_sec": 16601.6, "p50_ms": 1.762, "p99_ms": 9.327, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "mongodb", "threads": 16, "ops_per_sec": 13568.8, "p50_ms": 1.114, "p99_ms": 3.069, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "salvobase", "threads": 16, "ops_per_sec": 16652.9, "p50_ms": 1.742, "p99_ms": 7.719, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "B", "target": "mongodb", "threads": 16, "ops_per_sec": 13971.3, "p50_ms": 1.063, "p99_ms": 2.985, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "salvobase", "threads": 1, "ops_per_sec": 4837.7, "p50_ms": 0.195, "p99_ms": 0.412, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.067}
+{"workload": "C", "target": "mongodb", "threads": 1, "ops_per_sec": 3978.7, "p50_ms": 0.246, "p99_ms": 0.293, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.513}
+{"workload": "C", "target": "salvobase", "threads": 1, "ops_per_sec": 4816.7, "p50_ms": 0.196, "p99_ms": 0.422, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.076}
+{"workload": "C", "target": "mongodb", "threads": 1, "ops_per_sec": 3966.3, "p50_ms": 0.246, "p99_ms": 0.304, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.521}
+{"workload": "C", "target": "salvobase", "threads": 1, "ops_per_sec": 4672.3, "p50_ms": 0.199, "p99_ms": 0.451, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.14}
+{"workload": "C", "target": "mongodb", "threads": 1, "ops_per_sec": 3959.2, "p50_ms": 0.242, "p99_ms": 0.426, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.526}
+{"workload": "C", "target": "salvobase", "threads": 4, "ops_per_sec": 10857.7, "p50_ms": 0.312, "p99_ms": 1.199, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 4, "ops_per_sec": 9601.2, "p50_ms": 0.382, "p99_ms": 0.875, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.042}
+{"workload": "C", "target": "salvobase", "threads": 4, "ops_per_sec": 12569.8, "p50_ms": 0.285, "p99_ms": 0.834, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 4, "ops_per_sec": 10077.3, "p50_ms": 0.365, "p99_ms": 0.815, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "salvobase", "threads": 4, "ops_per_sec": 12679.2, "p50_ms": 0.278, "p99_ms": 0.854, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 4, "ops_per_sec": 9870.1, "p50_ms": 0.376, "p99_ms": 0.784, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.014}
+{"workload": "C", "target": "salvobase", "threads": 8, "ops_per_sec": 15668.8, "p50_ms": 0.428, "p99_ms": 1.618, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 8, "ops_per_sec": 12242.1, "p50_ms": 0.597, "p99_ms": 1.641, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "salvobase", "threads": 8, "ops_per_sec": 15716.1, "p50_ms": 0.422, "p99_ms": 1.703, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 8, "ops_per_sec": 12755.3, "p50_ms": 0.582, "p99_ms": 1.598, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "salvobase", "threads": 8, "ops_per_sec": 15763.5, "p50_ms": 0.426, "p99_ms": 1.555, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 8, "ops_per_sec": 9901.1, "p50_ms": 0.693, "p99_ms": 3.119, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.01}
+{"workload": "C", "target": "salvobase", "threads": 16, "ops_per_sec": 17809.7, "p50_ms": 0.68, "p99_ms": 3.619, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 16, "ops_per_sec": 13630.5, "p50_ms": 1.062, "p99_ms": 3.225, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "salvobase", "threads": 16, "ops_per_sec": 17371.4, "p50_ms": 0.716, "p99_ms": 3.755, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 16, "ops_per_sec": 13547.2, "p50_ms": 1.095, "p99_ms": 3.165, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "salvobase", "threads": 16, "ops_per_sec": 18059.6, "p50_ms": 0.704, "p99_ms": 3.265, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "C", "target": "mongodb", "threads": 16, "ops_per_sec": 13647.2, "p50_ms": 1.093, "p99_ms": 3.379, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "salvobase", "threads": 1, "ops_per_sec": 2782.6, "p50_ms": 0.903, "p99_ms": 24.111, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.384}
+{"workload": "D", "target": "mongodb", "threads": 1, "ops_per_sec": 3791.5, "p50_ms": 0.236, "p99_ms": 0.293, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.486}
+{"workload": "D", "target": "salvobase", "threads": 1, "ops_per_sec": 3555.3, "p50_ms": 0.897, "p99_ms": 1.96, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.664}
+{"workload": "D", "target": "mongodb", "threads": 1, "ops_per_sec": 3805.4, "p50_ms": 0.239, "p99_ms": 0.296, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.54}
+{"workload": "D", "target": "salvobase", "threads": 1, "ops_per_sec": 3407.1, "p50_ms": 0.197, "p99_ms": 0.411, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.674}
+{"workload": "D", "target": "mongodb", "threads": 1, "ops_per_sec": 3584.0, "p50_ms": 0.246, "p99_ms": 0.294, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.534}
+{"workload": "D", "target": "salvobase", "threads": 4, "ops_per_sec": 9088.1, "p50_ms": 0.296, "p99_ms": 1.104, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.005}
+{"workload": "D", "target": "mongodb", "threads": 4, "ops_per_sec": 9464.3, "p50_ms": 0.345, "p99_ms": 0.781, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.016}
+{"workload": "D", "target": "salvobase", "threads": 4, "ops_per_sec": 10412.6, "p50_ms": 1.001, "p99_ms": 1.972, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 4, "ops_per_sec": 9030.3, "p50_ms": 0.371, "p99_ms": 0.799, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.012}
+{"workload": "D", "target": "salvobase", "threads": 4, "ops_per_sec": 10258.3, "p50_ms": 0.272, "p99_ms": 0.805, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 4, "ops_per_sec": 9159.6, "p50_ms": 0.365, "p99_ms": 0.773, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "salvobase", "threads": 8, "ops_per_sec": 14457.8, "p50_ms": 0.386, "p99_ms": 1.351, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 8, "ops_per_sec": 11552.2, "p50_ms": 0.572, "p99_ms": 1.452, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "salvobase", "threads": 8, "ops_per_sec": 14315.4, "p50_ms": 0.389, "p99_ms": 1.398, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 8, "ops_per_sec": 11665.5, "p50_ms": 0.566, "p99_ms": 1.505, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "salvobase", "threads": 8, "ops_per_sec": 13539.5, "p50_ms": 0.412, "p99_ms": 1.451, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 8, "ops_per_sec": 9391.0, "p50_ms": 0.571, "p99_ms": 2.839, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.002}
+{"workload": "D", "target": "salvobase", "threads": 16, "ops_per_sec": 15671.5, "p50_ms": 1.298, "p99_ms": 3.101, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 16, "ops_per_sec": 11842.3, "p50_ms": 1.115, "p99_ms": 3.283, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "salvobase", "threads": 16, "ops_per_sec": 16383.8, "p50_ms": 1.196, "p99_ms": 4.483, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 16, "ops_per_sec": 12697.4, "p50_ms": 0.786, "p99_ms": 2.993, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "salvobase", "threads": 16, "ops_per_sec": 15351.5, "p50_ms": 0.717, "p99_ms": 3.289, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "D", "target": "mongodb", "threads": 16, "ops_per_sec": 12210.3, "p50_ms": 1.092, "p99_ms": 3.071, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "salvobase", "threads": 1, "ops_per_sec": 1003.9, "p50_ms": 88.744, "p99_ms": 155.135, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 1, "ops_per_sec": 1239.4, "p50_ms": 3.167, "p99_ms": 6.643, "commit": "78b8463", "date": "2027-01-02", "duration_s": 32.327}
+{"workload": "E", "target": "salvobase", "threads": 1, "ops_per_sec": 999.3, "p50_ms": 90.734, "p99_ms": 159.999, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 1, "ops_per_sec": 1246.1, "p50_ms": 3.16, "p99_ms": 6.559, "commit": "78b8463", "date": "2027-01-02", "duration_s": 32.078}
+{"workload": "E", "target": "salvobase", "threads": 1, "ops_per_sec": 1007.4, "p50_ms": 90.181, "p99_ms": 159.359, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 1, "ops_per_sec": 1229.5, "p50_ms": 3.207, "p99_ms": 6.515, "commit": "78b8463", "date": "2027-01-02", "duration_s": 32.292}
+{"workload": "E", "target": "salvobase", "threads": 4, "ops_per_sec": 1013.2, "p50_ms": 127.297, "p99_ms": 242.303, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 4, "ops_per_sec": 1204.6, "p50_ms": 6.503, "p99_ms": 14.639, "commit": "78b8463", "date": "2027-01-02", "duration_s": 16.598}
+{"workload": "E", "target": "salvobase", "threads": 4, "ops_per_sec": 1013.3, "p50_ms": 127.165, "p99_ms": 241.791, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 4, "ops_per_sec": 1193.2, "p50_ms": 6.631, "p99_ms": 15.047, "commit": "78b8463", "date": "2027-01-02", "duration_s": 16.809}
+{"workload": "E", "target": "salvobase", "threads": 4, "ops_per_sec": 1030.6, "p50_ms": 129.273, "p99_ms": 254.847, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 4, "ops_per_sec": 1192.2, "p50_ms": 6.643, "p99_ms": 14.767, "commit": "78b8463", "date": "2027-01-02", "duration_s": 16.847}
+{"workload": "E", "target": "salvobase", "threads": 8, "ops_per_sec": 1032.1, "p50_ms": 220.773, "p99_ms": 485.631, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 8, "ops_per_sec": 1290.7, "p50_ms": 11.707, "p99_ms": 29.535, "commit": "78b8463", "date": "2027-01-02", "duration_s": 15.456}
+{"workload": "E", "target": "salvobase", "threads": 8, "ops_per_sec": 1037.1, "p50_ms": 219.153, "p99_ms": 468.991, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 8, "ops_per_sec": 1288.1, "p50_ms": 11.775, "p99_ms": 30.223, "commit": "78b8463", "date": "2027-01-02", "duration_s": 15.608}
+{"workload": "E", "target": "salvobase", "threads": 8, "ops_per_sec": 1035.7, "p50_ms": 219.02, "p99_ms": 473.599, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 8, "ops_per_sec": 1298.6, "p50_ms": 11.703, "p99_ms": 29.551, "commit": "78b8463", "date": "2027-01-02", "duration_s": 15.419}
+{"workload": "E", "target": "salvobase", "threads": 16, "ops_per_sec": 1005.9, "p50_ms": 414.501, "p99_ms": 955.903, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 16, "ops_per_sec": 1338.3, "p50_ms": 20.599, "p99_ms": 70.911, "commit": "78b8463", "date": "2027-01-02", "duration_s": 14.956}
+{"workload": "E", "target": "salvobase", "threads": 16, "ops_per_sec": 1008.1, "p50_ms": 413.6, "p99_ms": 948.735, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 16, "ops_per_sec": 1320.5, "p50_ms": 20.951, "p99_ms": 71.423, "commit": "78b8463", "date": "2027-01-02", "duration_s": 15.131}
+{"workload": "E", "target": "salvobase", "threads": 16, "ops_per_sec": 1010.7, "p50_ms": 408.347, "p99_ms": 955.391, "commit": "78b8463", "date": "2027-01-02"}
+{"workload": "E", "target": "mongodb", "threads": 16, "ops_per_sec": 1331.5, "p50_ms": 20.807, "p99_ms": 69.951, "commit": "78b8463", "date": "2027-01-02", "duration_s": 15.033}
+{"workload": "F", "target": "salvobase", "threads": 1, "ops_per_sec": 2231.8, "p50_ms": 0.89, "p99_ms": 8.823, "commit": "78b8463", "date": "2027-01-02", "duration_s": 14.177}
+{"workload": "F", "target": "mongodb", "threads": 1, "ops_per_sec": 4027.6, "p50_ms": 0.241, "p99_ms": 0.3, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.732}
+{"workload": "F", "target": "salvobase", "threads": 1, "ops_per_sec": 2771.4, "p50_ms": 0.881, "p99_ms": 5.631, "commit": "78b8463", "date": "2027-01-02", "duration_s": 10.805}
+{"workload": "F", "target": "mongodb", "threads": 1, "ops_per_sec": 4033.0, "p50_ms": 0.24, "p99_ms": 0.31, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.699}
+{"workload": "F", "target": "salvobase", "threads": 1, "ops_per_sec": 2737.6, "p50_ms": 0.886, "p99_ms": 6.079, "commit": "78b8463", "date": "2027-01-02", "duration_s": 11.039}
+{"workload": "F", "target": "mongodb", "threads": 1, "ops_per_sec": 4037.7, "p50_ms": 0.238, "p99_ms": 0.322, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.716}
+{"workload": "F", "target": "salvobase", "threads": 4, "ops_per_sec": 4605.8, "p50_ms": 0.972, "p99_ms": 6.971, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.273}
+{"workload": "F", "target": "mongodb", "threads": 4, "ops_per_sec": 9690.3, "p50_ms": 0.378, "p99_ms": 0.827, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.545}
+{"workload": "F", "target": "salvobase", "threads": 4, "ops_per_sec": 4666.9, "p50_ms": 0.996, "p99_ms": 8.263, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.208}
+{"workload": "F", "target": "mongodb", "threads": 4, "ops_per_sec": 9640.5, "p50_ms": 0.385, "p99_ms": 0.81, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.563}
+{"workload": "F", "target": "salvobase", "threads": 4, "ops_per_sec": 3362.3, "p50_ms": 0.985, "p99_ms": 36.479, "commit": "78b8463", "date": "2027-01-02", "duration_s": 4.464}
+{"workload": "F", "target": "mongodb", "threads": 4, "ops_per_sec": 9462.3, "p50_ms": 0.387, "p99_ms": 0.89, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.588}
+{"workload": "F", "target": "salvobase", "threads": 8, "ops_per_sec": 4500.6, "p50_ms": 1.077, "p99_ms": 82.943, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.353}
+{"workload": "F", "target": "mongodb", "threads": 8, "ops_per_sec": 12079.7, "p50_ms": 0.609, "p99_ms": 1.534, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.238}
+{"workload": "F", "target": "salvobase", "threads": 8, "ops_per_sec": 6354.5, "p50_ms": 1.12, "p99_ms": 7.587, "commit": "78b8463", "date": "2027-01-02", "duration_s": 2.362}
+{"workload": "F", "target": "mongodb", "threads": 8, "ops_per_sec": 12317.4, "p50_ms": 0.598, "p99_ms": 1.535, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.223}
+{"workload": "F", "target": "salvobase", "threads": 8, "ops_per_sec": 4909.9, "p50_ms": 1.077, "p99_ms": 92.671, "commit": "78b8463", "date": "2027-01-02", "duration_s": 3.063}
+{"workload": "F", "target": "mongodb", "threads": 8, "ops_per_sec": 12267.9, "p50_ms": 0.608, "p99_ms": 1.466, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.229}
+{"workload": "F", "target": "salvobase", "threads": 16, "ops_per_sec": 12331.8, "p50_ms": 1.473, "p99_ms": 6.155, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.22}
+{"workload": "F", "target": "mongodb", "threads": 16, "ops_per_sec": 13186.4, "p50_ms": 1.144, "p99_ms": 3.047, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.141}
+{"workload": "F", "target": "salvobase", "threads": 16, "ops_per_sec": 11631.1, "p50_ms": 1.446, "p99_ms": 8.407, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.288}
+{"workload": "F", "target": "mongodb", "threads": 16, "ops_per_sec": 12617.2, "p50_ms": 1.127, "p99_ms": 4.947, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.195}
+{"workload": "F", "target": "salvobase", "threads": 16, "ops_per_sec": 11331.6, "p50_ms": 1.452, "p99_ms": 9.199, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.323}
+{"workload": "F", "target": "mongodb", "threads": 16, "ops_per_sec": 13322.5, "p50_ms": 1.131, "p99_ms": 3.129, "commit": "78b8463", "date": "2027-01-02", "duration_s": 1.123}
